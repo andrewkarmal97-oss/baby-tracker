@@ -2,7 +2,7 @@
   "name": "Baby Tracker",
   "short_name": "Baby",
   "description": "Simple baby care event tracker",
-  "start_url": "/baby-tracker.html",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#1a1a2e",
   "theme_color": "#1a1a2e",

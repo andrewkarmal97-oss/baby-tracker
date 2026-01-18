@@ -1,7 +1,8 @@
-const CACHE_NAME = 'baby-tracker-v1';
+const CACHE_NAME = 'baby-tracker-v2';
 const ASSETS = [
-  '/baby-tracker.html',
-  '/manifest.json'
+  './',
+  './index.html',
+  './manifest.json'
 ];
 
 // Install service worker and cache assets
@@ -30,6 +31,6 @@ self.addEventListener('fetch', event => {
   event.respondWith(
     caches.match(event.request)
       .then(response => response || fetch(event.request))
-      .catch(() => caches.match('/baby-tracker.html'))
+      .catch(() => caches.match('./index.html'))
   );
 });
